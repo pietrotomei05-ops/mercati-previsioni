@@ -20,10 +20,11 @@ Registro pubblico di previsioni su eventi sì/no fatte da modelli linguistici (C
 | `risoluzioni.jsonl` | esito (1, 0, o `null` se la domanda è annullata), istante, fonte. |
 | `tentativi.jsonl` | registro dei tentativi di rodaggio e di prova. |
 | `fusioni.jsonl` | gruppi di domande uniti perché non indipendenti. |
+| `esclusioni.jsonl` | domande già entrate e poi escluse perché riguardano una singola società quotata: id, data, motivo, riferimento alla regola, versione dell'elenco. Su queste domande non ci sono previsioni né riferimenti, e non entrano nei test. |
 
 ## Che cosa non c'è
 
-Per rispettare i termini d'uso delle fonti, per le domande esterne (Polymarket, Metaculus, Manifold, ForecastBench) il registro riporta solo id, link, date, gruppo, classe e orizzonti: niente titoli, testi o probabilità della folla. Le domande si leggono dal link. Non ci sono domande su singoli titoli quotati. Niente di quanto è qui è un consiglio di investimento o un invito a scommettere.
+Per rispettare i termini d'uso delle fonti, per le domande esterne (Polymarket, Metaculus, Manifold, ForecastBench) il registro riporta solo id, link, date, gruppo, classe e orizzonti: niente titoli, testi o probabilità della folla. Le domande si leggono dal link. Le domande su singole società quotate non entrano. Quelle entrate prima del controllo restano in `domande.jsonl`, perché il registro non si riscrive, e sono elencate in `esclusioni.jsonl`. Niente di quanto è qui è un consiglio di investimento o un invito a scommettere.
 
 ## Licenze
 
