@@ -561,3 +561,5 @@
 {"base_storica":null,"domanda":"pm:1250463","gruppo":"G00811","istante":"2026-12-22T15:01:10Z","orizzonte":30,"p50":0.5,"ultima_variazione":null,"versione_codice":"009d9e0"}
 {"base_storica":null,"domanda":"pm:1250465","gruppo":"G00811","istante":"2026-12-22T15:01:10Z","orizzonte":30,"p50":0.5,"ultima_variazione":null,"versione_codice":"009d9e0"}
 {"base_storica":null,"domanda":"pm:7789135","gruppo":"G00012","istante":"2026-12-22T15:01:10Z","orizzonte":7,"p50":0.5,"ultima_variazione":null,"versione_codice":"009d9e0"}
+{"base_storica":null,"domanda":"pm:7687821","gruppo":"G00001","istante":"2026-12-23T14:58:47Z","orizzonte":7,"p50":0.5,"ultima_variazione":null,"versione_codice":"c3e8d91"}
+{"base_storica":null,"domanda":"mf:Q29chPCq2d","gruppo":"G00868","istante":"2026-12-23T14:58:47Z","orizzonte":7,"p50":0.5,"ultima_variazione":null,"versione_codice":"c3e8d91"}
