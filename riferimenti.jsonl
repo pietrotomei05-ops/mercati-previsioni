@@ -4641,3 +4641,4 @@
 {"base_storica":null,"domanda":"pm:8056095","gruppo":"G00004","istante":"2026-12-28T17:52:22Z","orizzonte":7,"p50":0.5,"ultima_variazione":null,"versione_codice":"c3e8d91"}
 {"base_storica":null,"domanda":"pm:8056096","gruppo":"G00004","istante":"2026-12-28T17:52:22Z","orizzonte":7,"p50":0.5,"ultima_variazione":null,"versione_codice":"c3e8d91"}
 {"base_storica":0.3670886075949367,"domanda":"macro:fomc:2027-01-27","gruppo":"G00820","istante":"2026-12-28T21:08:18Z","orizzonte":30,"p50":0.5,"ultima_variazione":1.0,"versione_codice":"c3e8d91"}
+{"base_storica":null,"domanda":"macro:benzina:2027-01-04","gruppo":"G00650","istante":"2026-12-28T23:35:16Z","orizzonte":7,"p50":0.5,"ultima_variazione":null,"versione_codice":"c3e8d91"}
