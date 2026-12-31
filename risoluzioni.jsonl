@@ -97,3 +97,15 @@
 {"domanda":"fb:serpapi:flight_departure_delay__tg920-bkk-fra:2026-12-20:2026-12-27","esito":0,"fonte":"https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/2026-12-20_resolution_set.json","istante":"2026-12-30T15:12:42Z"}
 {"domanda":"fb:serpapi:flight_departure_delay__ua1-sfo-sin:2026-12-20:2026-12-27","esito":1,"fonte":"https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/2026-12-20_resolution_set.json","istante":"2026-12-30T15:12:42Z"}
 {"domanda":"fb:serpapi:flight_departure_delay__ul503-cmb-lhr:2026-12-20:2026-12-27","esito":0,"fonte":"https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/2026-12-20_resolution_set.json","istante":"2026-12-30T15:12:42Z"}
+{"domanda":"mf:IStRcR0hR2","esito":1,"fonte":"https://api.manifold.markets/v0/market/IStRcR0hR2","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"mf:UA9g2tAOAl:0AhQyAPtAg","esito":1,"fonte":"https://api.manifold.markets/v0/market/UA9g2tAOAl","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"mf:UA9g2tAOAl:SP6l59LIdl","esito":0,"fonte":"https://api.manifold.markets/v0/market/UA9g2tAOAl","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"mf:UA9g2tAOAl:dh0ZpPCg0N","esito":0,"fonte":"https://api.manifold.markets/v0/market/UA9g2tAOAl","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"mf:UA9g2tAOAl:h9gy9plRn6","esito":0,"fonte":"https://api.manifold.markets/v0/market/UA9g2tAOAl","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"mf:UA9g2tAOAl:uIOyLuZZnl","esito":0,"fonte":"https://api.manifold.markets/v0/market/UA9g2tAOAl","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"mf:cO8ZstgLhE","esito":1,"fonte":"https://api.manifold.markets/v0/market/cO8ZstgLhE","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"pm:2495311","esito":0,"fonte":"https://gamma-api.polymarket.com/events/580965","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"pm:2495312","esito":0,"fonte":"https://gamma-api.polymarket.com/events/580965","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"pm:2495313","esito":0,"fonte":"https://gamma-api.polymarket.com/events/580965","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"pm:2495314","esito":0,"fonte":"https://gamma-api.polymarket.com/events/580965","istante":"2026-12-31T15:19:36Z"}
+{"domanda":"pm:7945314","esito":1,"fonte":"https://gamma-api.polymarket.com/events/1484346","istante":"2026-12-31T15:19:36Z"}
